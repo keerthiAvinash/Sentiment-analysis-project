@@ -1,0 +1,10 @@
+README.md
+setup.py
+sentiment/__init__.py
+sentiment/sentiment_analysis.py
+sentiment_analysis.egg-info/PKG-INFO
+sentiment_analysis.egg-info/SOURCES.txt
+sentiment_analysis.egg-info/dependency_links.txt
+sentiment_analysis.egg-info/requires.txt
+sentiment_analysis.egg-info/top_level.txt
+tests/test_sentiment.py
